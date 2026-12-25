@@ -1,0 +1,13 @@
+# İmza anahtarı ve şifresi asla depoya girmez
+*.jks
+*.keystore
+imza.properties
+*GIZLI*
+# Derleme çıktıları ve araçlar
+android/ara/
+android/cikti/
+android/araclar/
+*.apk
+*.aab
+*.idsig
+__pycache__/
